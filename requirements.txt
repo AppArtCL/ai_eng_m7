@@ -172,7 +172,7 @@ openinference-semantic-conventions==0.1.41
     #   arize-phoenix-otel
     #   openinference-instrumentation
     #   openinference-instrumentation-langchain
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
     # via
     #   fastapi
     #   openinference-instrumentation
